@@ -149,3 +149,7 @@ fail: ground operations and landings are not straight constant-speed flyovers. F
 ## License
 
 [MIT](LICENSE)
+
+---
+
+Made by [@dreamiurg](https://dreamiurg.net) in Seattle. If this saved you some time, you can [buy me a coffee](https://ko-fi.com/dreamiurg).
